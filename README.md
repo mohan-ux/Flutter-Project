@@ -438,3 +438,4 @@ Special thanks to our contributors and the open-source community:
 ![AgriNext Banner](https://via.placeholder.com/1200x200/2E7D32/FFFFFF?text=AgriNext+-+Smart+Agriculture+Solutions)
 
 </div>
+
