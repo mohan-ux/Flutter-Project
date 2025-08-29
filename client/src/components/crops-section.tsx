@@ -8,8 +8,9 @@ import { Calendar, MapPin } from "lucide-react";
 export default function CropsSection() {
   const { user } = useAuth();
 
-  const { data: crops = [], isLoading } = useQuery({
-    queryKey: ["/api/crops", `userId=${user?.id}`]
+  const { data: crops = [], isLoading } = useQuery<any[]>({
+    queryKey: ["/api/crops", `userId=${user?.id}`],
+    enabled: !!user?.id
   });
 
   const getStatusColor = (status: string) => {

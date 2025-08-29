@@ -9,7 +9,7 @@ export default function CropDetails() {
   const [, params] = useRoute("/crop/:id");
   const cropId = params?.id;
 
-  const { data: crop, isLoading } = useQuery({
+  const { data: crop, isLoading } = useQuery<any>({
     queryKey: ["/api/crops", cropId],
     enabled: !!cropId
   });

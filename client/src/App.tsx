@@ -33,12 +33,31 @@ export const useAuth = () => {
 };
 
 function Router() {
+  const { user, isLoading } = useAuth();
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-primary"></div>
+      </div>
+    );
+  }
+
+  // If user is logged in, redirect to dashboard from root
   return (
     <Switch>
-      <Route path="/"><AuthPage /></Route>
-      <Route path="/dashboard"><Dashboard /></Route>
-      <Route path="/crop/:id"><CropDetails /></Route>
-      <Route path="/marketplace"><Marketplace /></Route>
+      <Route path="/">
+        {user ? <Dashboard /> : <AuthPage />}
+      </Route>
+      <Route path="/dashboard">
+        {user ? <Dashboard /> : <AuthPage />}
+      </Route>
+      <Route path="/crop/:id">
+        {user ? <CropDetails /> : <AuthPage />}
+      </Route>
+      <Route path="/marketplace">
+        {user ? <Marketplace /> : <AuthPage />}
+      </Route>
       <Route><NotFound /></Route>
     </Switch>
   );

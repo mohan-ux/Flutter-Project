@@ -9,16 +9,19 @@ import { Activity, CheckCircle, DollarSign, Clock } from "lucide-react";
 export default function Dashboard() {
   const { user } = useAuth();
 
-  const { data: crops = [] } = useQuery({
-    queryKey: ["/api/crops", `userId=${user?.id}`]
+  const { data: crops = [] } = useQuery<any[]>({
+    queryKey: ["/api/crops", `userId=${user?.id}`],
+    enabled: !!user?.id
   });
 
-  const { data: orders = [] } = useQuery({
-    queryKey: ["/api/orders", `userId=${user?.id}`]
+  const { data: orders = [] } = useQuery<any[]>({
+    queryKey: ["/api/orders", `userId=${user?.id}`],
+    enabled: !!user?.id
   });
 
-  const { data: activities = [] } = useQuery({
-    queryKey: ["/api/activities", `userId=${user?.id}`]
+  const { data: activities = [] } = useQuery<any[]>({
+    queryKey: ["/api/activities", `userId=${user?.id}`],
+    enabled: !!user?.id
   });
 
   const activeCrops = crops.length;

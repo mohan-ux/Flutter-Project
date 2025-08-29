@@ -10,7 +10,7 @@ export default function MarketplaceSection() {
   const { user } = useAuth();
   const { toast } = useToast();
 
-  const { data: items = [], isLoading } = useQuery({
+  const { data: items = [], isLoading } = useQuery<any[]>({
     queryKey: ["/api/marketplace"]
   });
 

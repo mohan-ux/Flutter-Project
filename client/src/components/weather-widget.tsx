@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Sun, Cloud, CloudRain, RotateCcw } from "lucide-react";
 
 export default function WeatherWidget() {
-  const { data: weather, isLoading, refetch } = useQuery({
+  const { data: weather, isLoading, refetch } = useQuery<any>({
     queryKey: ["/api/weather", "location=Springfield, IL"]
   });
 
