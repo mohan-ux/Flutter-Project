@@ -1,0 +1,48 @@
+You are an expert Flutter developer. 
+I want you to build a Flutter app project called "AgriNext – Next-Gen Agritech Frontend" as part of a coding assessment. 
+I will run this inside Replit, so generate the full Flutter project structure.
+
+🎯 Requirements:
+1. **Theme**: Agritech
+   - A farmer dashboard showing weather info, crop details, and a marketplace.
+   - Simple login/signup page.
+   - Dashboard with cards for Weather, Crops, Marketplace.
+   - Detail page for crops (name, price, health status).
+   - Use dummy API data (from JSONPlaceholder or local mock JSON).
+
+2. **System Architecture**:
+   - Flutter frontend (UI + state management).
+   - API layer using `http` package.
+   - Mock APIs documented (GET /weather, GET /crops, POST /order).
+
+3. **UI/UX**:
+   - Modern, clean UI with `Material` widgets.
+   - Use `ListView` or `GridView` for displaying crops.
+   - Add icons, cards, and colors that fit an agriculture theme (green tones).
+   - Responsive layout.
+
+4. **Code Guidelines**:
+   - Screens: `login.dart`, `dashboard.dart`, `crop_details.dart`.
+   - API service in `api_service.dart`.
+   - Dummy data for weather and crops if API is offline.
+   - Use state management with `setState` (simple, no Bloc/Provider needed for now).
+
+5. **Documentation**:
+   - Add an `ARCHITECTURE.md` file with a flow diagram (text-based ASCII diagram if images not possible).
+   - Add an `API_DOC.md` with endpoint descriptions:
+       - GET /weather → returns weather info (sample JSON).
+       - GET /crops → returns crop list.
+       - POST /order → place an order for seeds or fertilizer.
+   - Include screenshots placeholder instructions.
+
+6. **Optional (bonus)**:
+   - Add a simple Dockerfile to run the app in a container.
+   - Add deployment instructions in `DEPLOY.md` (Firebase Hosting or Docker).
+
+📦 Deliverables:
+- Full Flutter project in Replit.
+- Files: `/lib/screens/*.dart`, `/lib/services/api_service.dart`.
+- Markdown docs: `ARCHITECTURE.md`, `API_DOC.md`, `DEPLOY.md`.
+- Ready to run with `flutter run`.
+
+Generate the **entire project code and docs** now.
